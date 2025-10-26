@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="slider_0">#eb5e28</color> <!-- Orange_0 -->
+    <color name="slider_1">#219ebc</color> <!-- Blue_1 -->
+    <color name="slider_2">#6a4c93</color> <!-- Purple_2 -->
+    <color name="slider_3">#606c38</color> <!-- Green_3 -->
+    <color name="veryLightGreen">#E9F4EA</color> <!-- Green_3 -->
+    <color name="darkGreen">#6b8061</color>
+    <color name="lightGreen">#88DB5D</color>
+    <color name="darkOrange">#FF5722</color>
+    <color name="lightOrange">#FFE3D5</color>
+    <color name="darkPink">#FF327A</color>
+    <color name="lightPink">#FFDAE9</color>
+    <color name="lightGrey">#DBDBDB</color>
+    <color name="lightBlue">#ACFCFF</color>
+    <color name="darkBlue">#2196F3</color>
+    <color name="darkGrey">#7E7E7E</color>
+    <color name="red">#FF0000</color>
+</resources>

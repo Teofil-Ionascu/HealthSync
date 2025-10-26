@@ -1,0 +1,94 @@
+[versions]
+agp = "8.9.1"
+androidxConnectClient = "1.1.0-alpha07"
+androidxConnectClientVersion = "1.1.0-alpha12"
+connectClient = "1.1.0-rc01"
+connectClientVersion = "1.1.0-alpha06"
+credentialsPlayServicesAuth = "1.5.0-alpha02"
+firebaseAuthVersion = "21.0.1"
+firebaseFirestore = "25.0.0"
+firebaseFirestoreVersion = "24.0.0"
+glide = "4.15.1"
+googleFirebaseAuth = "22.0.0"
+googleServices = "4.4.2"
+googleServicesVersion = "4.4.0"
+guava = "32.0.1-android"
+guavaVersion = "32.1.2-android"
+healthConnectClient = "1.0.0-beta01"
+healthConnectClientVersion = "1.1.0-alpha06"
+junit = "4.13.2"
+junitVersion = "1.1.5"
+espressoCore = "3.5.1"
+appcompat = "1.6.1"
+kotlinxCoroutinesAndroid = "1.7.3"
+lifecycleLivedataKtxVersion = "2.8.7"
+lifecycleViewmodelKtxVersion = "2.8.7"
+lottie = "3.7.0"
+material = "1.10.0"
+activity = "1.8.0"
+constraintlayout = "2.1.4"
+annotation = "1.6.0"
+lifecycleLivedataKtx = "2.6.1"
+lifecycleViewmodelKtx = "2.6.1"
+googleGmsGoogleServices = "4.4.2"
+firebaseAuth = "23.0.0"
+firebaseDatabase = "21.0.0"
+mpandroidchart = "3.1.0"
+mpandroidchartVersion = "v3.1.0"
+picasso = "2.71828"
+playServicesAds = "24.2.0"
+firebaseCrashlyticsBuildtools = "3.0.3"
+kotlin = "2.1.21"
+coreKtx = "1.16.0"
+
+[libraries]
+compiler = { module = "com.github.bumptech.glide:compiler", version.ref = "glide" }
+connect-client = { module = "androidx.health.connect:connect-client", version.ref = "connectClient" }
+connect-client-v110alpha06 = { module = "androidx.health.connect:connect-client", version.ref = "connectClientVersion" }
+connect-client-v110alpha07 = { module = "androidx.health.connect:connect-client", version.ref = "androidxConnectClient" }
+connect-client-v110alpha12 = { module = "androidx.health.connect:connect-client", version.ref = "androidxConnectClientVersion" }
+credentials = { module = "androidx.credentials:credentials", version.ref = "credentialsPlayServicesAuth" }
+credentials-play-services-auth = { module = "androidx.credentials:credentials-play-services-auth", version.ref = "credentialsPlayServicesAuth" }
+firebase-auth-v2101 = { module = "com.google.firebase:firebase-auth", version.ref = "firebaseAuthVersion" }
+firebase-auth-v2200 = { module = "com.google.firebase:firebase-auth", version.ref = "googleFirebaseAuth" }
+firebase-firestore = { module = "com.google.firebase:firebase-firestore", version.ref = "firebaseFirestore" }
+firebase-firestore-v2400 = { module = "com.google.firebase:firebase-firestore", version.ref = "firebaseFirestoreVersion" }
+firebase-storage = { module = "com.google.firebase:firebase-storage", version.ref = "firebaseAuthVersion" }
+glide = { module = "com.github.bumptech.glide:glide", version.ref = "glide" }
+google-services = { module = "com.google.gms:google-services", version.ref = "googleServices" }
+google-services-v440 = { module = "com.google.gms:google-services", version.ref = "googleServicesVersion" }
+guava = { module = "com.google.guava:guava", version.ref = "guava" }
+guava-v3212android = { module = "com.google.guava:guava", version.ref = "guavaVersion" }
+health-connect-client = { module = "androidx.health.connect:health-connect-client", version.ref = "healthConnectClient" }
+health-connect-client-v110alpha06 = { module = "androidx.health.connect:health-connect-client", version.ref = "healthConnectClientVersion" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "kotlinxCoroutinesAndroid" }
+lifecycle-livedata-ktx-v287 = { module = "androidx.lifecycle:lifecycle-livedata-ktx", version.ref = "lifecycleLivedataKtxVersion" }
+lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose" }
+lifecycle-viewmodel-ktx-v287 = { module = "androidx.lifecycle:lifecycle-viewmodel-ktx", version.ref = "lifecycleViewmodelKtxVersion" }
+lottie = { module = "com.airbnb.android:lottie", version.ref = "lottie" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+activity = { group = "androidx.activity", name = "activity", version.ref = "activity" }
+constraintlayout = { group = "androidx.constraintlayout", name = "constraintlayout", version.ref = "constraintlayout" }
+annotation = { group = "androidx.annotation", name = "annotation", version.ref = "annotation" }
+lifecycle-livedata-ktx = { group = "androidx.lifecycle", name = "lifecycle-livedata-ktx", version.ref = "lifecycleLivedataKtx" }
+lifecycle-viewmodel-ktx = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-ktx", version.ref = "lifecycleViewmodelKtx" }
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth", version.ref = "firebaseAuth" }
+firebase-database = { group = "com.google.firebase", name = "firebase-database", version.ref = "firebaseDatabase" }
+mpandroidchart-v310 = { module = "com.github.PhilJay:MPAndroidChart", version.ref = "mpandroidchart" }
+philjay-mpandroidchart = { module = "com.github.PhilJay:MPAndroidChart", version.ref = "mpandroidchartVersion" }
+picasso = { module = "com.squareup.picasso:picasso", version.ref = "picasso" }
+firebase-crashlytics-buildtools = { group = "com.google.firebase", name = "firebase-crashlytics-buildtools", version.ref = "firebaseCrashlyticsBuildtools" }
+core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+
+
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+google-gms-google-services = { id = "com.google.gms.google-services", version.ref = "googleGmsGoogleServices" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+
+

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "289284796701",
+    "project_id": "health-app-e738d",
+    "storage_bucket": "health-app-e738d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289284796701:android:33f87e35475ecf8678f1f4",
+        "android_client_info": {
+          "package_name": "com.example.healthapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoze1NeONkH7_x4r7NWvo1Sf4asJHjNTI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

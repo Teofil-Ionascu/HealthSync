@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <script type="text/javascript" src="https://www.gstatic.com/charts/loader.js"></script>
+    <script>
+      google.charts.load('current', {packages: ['corechart']});
+      google.charts.setOnLoadCallback(drawChart);
+
+      let chartData = [['Date', 'Steps']];
+
+      function setDataFromAndroid(dataJson) {
+        const dataArray = JSON.parse(dataJson);
+        chartData = [['Date', 'Steps'], ...dataArray];
+        drawChart();
+      }
+
+      function drawChart() {
+        var data = google.visualization.arrayToDataTable(chartData);
+        var options = {
+          title: 'Weekly Step Count',
+          hAxis: {title: 'Date'},
+          vAxis: {title: 'Steps'},
+          legend: 'none',
+          colors: ['#42a5f5']
+        };
+        var chart = new google.visualization.ColumnChart(document.getElementById('chart_div'));
+        chart.draw(data, options);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="chart_div" style="width:100%; height:100%;"></div>
+  </body>
+</html>

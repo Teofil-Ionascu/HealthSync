@@ -1,0 +1,21 @@
+// Root-level build.gradle (Project-level)
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+        flatDir {
+            dirs 'libs'
+        }
+    }
+    dependencies {
+        classpath(libs.google.services) // pulls version from libs.versions.toml
+    }
+}
+
+plugins {
+    alias(libs.plugins.android.application) apply false
+    alias(libs.plugins.google.gms.google.services) apply false
+    alias(libs.plugins.kotlin.android) apply false
+}
+

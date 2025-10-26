@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="3dp"
+    android:background="@drawable/card_view_shape"
+    android:padding="8dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/productImageLayout"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_marginStart="1dp"
+        android:background="@drawable/products_shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/caloriesTextView"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageView
+            android:id="@+id/productImageView"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/nameTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Banana"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        app:layout_constraintBottom_toTopOf="@+id/weightTextView"
+        app:layout_constraintEnd_toStartOf="@+id/caloriesTextView"
+        app:layout_constraintHorizontal_bias="0.425"
+        app:layout_constraintStart_toEndOf="@+id/productImageLayout"
+        app:layout_constraintTop_toTopOf="@+id/productImageLayout"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <TextView
+        android:id="@+id/weightTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="6dp"
+        android:text="100 gr"
+        android:textColor="@color/darkGrey"
+        app:layout_constraintBottom_toBottomOf="@+id/productImageLayout"
+        app:layout_constraintEnd_toEndOf="@+id/nameTextView"
+        app:layout_constraintHorizontal_bias="0.4"
+        app:layout_constraintStart_toStartOf="@+id/nameTextView" />
+
+    <TextView
+        android:id="@+id/caloriesTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="48 kcal"
+        android:textColor="@color/darkGreen"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.627"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.222" />
+
+    <TextView
+        android:id="@+id/proteinsTextView"
+        android:layout_width="40dp"
+        android:layout_height="20dp"
+        android:background="@drawable/rounded_box_shape"
+        android:backgroundTint="@color/darkOrange"
+        android:gravity="center"
+        android:text="68"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toEndOf="@+id/carbsTextView"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/carbsTextView"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/fatsTextView"
+        android:layout_width="40dp"
+        android:layout_height="20dp"
+        android:background="@drawable/rounded_box_shape"
+        android:backgroundTint="@color/darkPink"
+        android:gravity="center"
+        android:text="37"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/carbsTextView"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/carbsTextView" />
+
+
+    <TextView
+        android:id="@+id/carbsTextView"
+        android:layout_width="40dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="12dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="2dp"
+        android:background="@drawable/rounded_box_shape"
+        android:backgroundTint="@color/darkBlue"
+        android:gravity="center"
+        android:text="58"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toTopOf="@+id/fatsTextView"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.062"
+        app:layout_constraintStart_toEndOf="@+id/caloriesTextView"
+        app:layout_constraintTop_toBottomOf="@+id/proteinsTextView"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <ImageButton
+        android:id="@+id/minusButton"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:background="@drawable/minus_shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.88"
+        app:layout_constraintStart_toEndOf="@+id/carbsTextView"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <TextView
+        android:id="@+id/productQuantity"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/products_shape"
+        android:gravity="center"
+        android:padding="3dp"
+        android:text="0"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/caloriesTextView"
+        app:layout_constraintStart_toStartOf="@+id/caloriesTextView"
+        app:layout_constraintTop_toBottomOf="@+id/caloriesTextView" />
+
+    <ImageButton
+        android:id="@+id/plusButton"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:background="@drawable/plus_shape"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.705"
+        app:layout_constraintStart_toEndOf="@+id/carbsLetter"
+        app:layout_constraintTop_toBottomOf="@+id/minusButton"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <TextView
+        android:id="@+id/proteinsLetter"
+        android:layout_width="15dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_box_shape"
+        android:backgroundTint="@color/darkOrange"
+        android:gravity="center"
+        android:text="P"
+        android:textColor="@color/white"
+        app:layout_constraintEnd_toEndOf="@+id/carbsLetter"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/carbsLetter"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/carbsLetter"
+        android:layout_width="15dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:background="@drawable/rounded_box_shape"
+        android:backgroundTint="@color/darkBlue"
+        android:gravity="center"
+        android:text="C"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toTopOf="@+id/fatsLetter"
+        app:layout_constraintEnd_toStartOf="@+id/minusButton"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toEndOf="@+id/carbsTextView"
+        app:layout_constraintTop_toBottomOf="@+id/proteinsLetter"
+        app:layout_constraintVertical_bias="0.571" />
+
+    <TextView
+        android:id="@+id/fatsLetter"
+        android:layout_width="15dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/rounded_box_shape"
+        android:backgroundTint="@color/darkPink"
+        android:gravity="center"
+        android:text="F"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/carbsLetter"
+        app:layout_constraintStart_toStartOf="@+id/carbsLetter" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
